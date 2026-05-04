@@ -1,0 +1,32 @@
+[tool.poetry]
+package-mode = false
+
+[project]
+name = "daily-slack-msg-summary"
+version = "0.1.0"
+description = "Daily delivery summary tool"
+authors = [
+    {name = "Porntip Chaibamrung",email = "tipi.chaibamrung@posti.com"}
+]
+readme = "README.md"
+requires-python = "^3.13"
+dependencies = [
+    "fastapi>=0.115.0,<1.0.0",
+    "openai>=1.50.0,<2.0.0",
+    "pydantic-settings>=2.7.0,<3.0.0",
+    "uvicorn>=0.30.0,<1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0,<9.0.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

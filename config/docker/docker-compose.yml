@@ -1,0 +1,13 @@
+services:
+  api:
+    build:
+      context: ../..
+      dockerfile: config/docker/Dockerfile
+    container_name: daily-slack-msg-summary-api
+    ports:
+      - "8000:8000"
+    env_file:
+      - ../../.env
+    volumes:
+      - ../../data:/app/data
+      - ../../output:/app/output

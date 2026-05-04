@@ -1,0 +1,96 @@
+{
+  "timezone": "Europe/Helsinki",
+  "date": "2026-05-04",
+  "channels": [
+    {
+      "name": "team-daily",
+      "messages": [
+        {
+          "ts": "2026-05-04T09:05:00",
+          "user": "Engineer A",
+          "text": "Morning all, deploy from last night went fine"
+        },
+        {
+          "ts": "2026-05-04T09:12:00",
+          "user": "Engineer B",
+          "text": "Noticed mismatch between UI and CSV export for total delivery count"
+        },
+        {
+          "ts": "2026-05-04T09:18:00",
+          "user": "Manager",
+          "text": "Is this customer-visible?"
+        },
+        {
+          "ts": "2026-05-04T09:22:00",
+          "user": "Engineer B",
+          "text": "Yes, but only for large shipment volumes"
+        },
+        {
+          "ts": "2026-05-04T09:40:00",
+          "user": "Engineer A",
+          "text": "Creating backend fix, ETA today"
+        }
+      ]
+    },
+    {
+      "name": "delivery-support",
+      "messages": [
+        {
+          "ts": "2026-05-04T10:55:00",
+          "user": "Support",
+          "text": "Customer reported CSV export shows double shipment count compared to UI"
+        },
+        {
+          "ts": "2026-05-04T11:02:00",
+          "user": "Engineer B",
+          "text": "This matches what we saw earlier, relates to aggregation logic"
+        },
+        {
+          "ts": "2026-05-04T11:15:00",
+          "user": "Engineer A",
+          "text": "Fix tested in TST, looks good"
+        },
+        {
+          "ts": "2026-05-04T11:30:00",
+          "user": "Engineer A",
+          "text": "Will deploy to prod tomorrow morning"
+        }
+      ]
+    },
+    {
+      "name": "project-tracking",
+      "messages": [
+        {
+          "ts": "2026-05-04T13:10:00",
+          "user": "Product Owner",
+          "text": "Any risk this affects SLA reporting?"
+        },
+        {
+          "ts": "2026-05-04T13:18:00",
+          "user": "Engineer B",
+          "text": "No SLA impact, reporting layer only"
+        },
+        {
+          "ts": "2026-05-04T13:45:00",
+          "user": "Product Owner",
+          "text": "OK, let's communicate fix timeline to support"
+        }
+      ]
+    },
+    {
+      "name": "random-chatter",
+      "messages": [
+        {
+          "ts": "2026-05-04T14:30:00",
+          "user": "Engineer C",
+          "text": "lunch 🍕"
+        },
+        {
+          "ts": "2026-05-04T14:55:00",
+          "user": "Engineer D",
+          "text": "+1"
+        }
+      ]
+    }
+  ]
+}
